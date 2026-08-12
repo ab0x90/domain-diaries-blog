@@ -38,12 +38,12 @@ body {
 
 .banner {
     text-align: center;
-    padding: 2rem 1rem;
+    padding: 3rem 2rem;
 }
 
 .logo {
-    max-width: 500px;
-    width: 100%;
+    max-width: 900px;
+    width: 90%;
     height: auto;
 }
 
@@ -165,6 +165,10 @@ body {
     flex-wrap: wrap;
 }
 
+.post-meta .author {
+    color: var(--accent-cyan);
+}
+
 .tags {
     display: flex;
     gap: 0.5rem;
@@ -180,6 +184,22 @@ body {
 
 .post-content {
     font-size: 1.05rem;
+}
+
+/* Images - multiple selectors to ensure centering works */
+.post-content img,
+.post-content p img,
+.post-content p > img,
+article img {
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid #222;
 }
 
 .post-content h2 {
@@ -281,7 +301,12 @@ body {
 /* Responsive */
 @media (max-width: 600px) {
     .logo {
-        max-width: 300px;
+        width: 95%;
+        max-width: none;
+    }
+    
+    .banner {
+        padding: 1.5rem 1rem;
     }
     
     .post-title {
