@@ -23,11 +23,11 @@ It should be noted that the domain/credentials leveraged for this blog post are 
 ---
 ### What is a WIM file?
 
-A `.wim` file is a Windows Imagine Format File which windows uses to package Windows Operating System images for enterprise deployment. A `.wim` file is actually an image archive and can contain multiple Windows images. In this scenario, there is only one, but each image would have its own corresponding index number. 
+A `.wim` file is a Windows Imaging Format File which Windows uses to package Operating System images for enterprise deployment. A `.wim` file is actually an image archive and can contain multiple Windows images. In this scenario, there is only one, but each image would have its own corresponding index number. 
 
 ![](/assets/images/wim3.png)
 
-In some cases, theses shares have been accessible from an unauthenticated perspective. More commonly however, a low lever user account in the domain will at least have READ privileges over the target share. Look for names such as RemoteInstall, REMINST, or anything containing the word "deploy". I have setup a share in my lab similar to what has been identified on real-world engagements. 
+In some cases, theses shares have been accessible from an unauthenticated perspective. More commonly however, a low lever user account in the domain will have at least have READ privileges over the target share. Look for names such as RemoteInstall, REMINST, or anything containing the word "deploy". I have setup a share in my lab similar to what has been identified on real-world engagements. 
 
 ![](/assets/images/wim2.png)
 
