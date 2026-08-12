@@ -63,9 +63,9 @@ Manually browsing these files, you may come across registry hives, `.ini` or con
 
 While the manual approach works when there's one or two images, in real enterprise environments there is usually many more and dumping each one manually would take up valuable engagement time. That's where `wim_dump.py` makes this process much faster and more efficient. This tool will:
 - Authenticate to a system or specific share
-- Enumerate the files accessible and identify any `.wim` files
+- Enumerate the shares accessible and identify any `.wim` files
 - Prompt the user with options to download one, a specific range, or all of the discovered files
-- Automatically analyze downloaded `.wim` files and output and sensitive data to the terminal
+- Automatically analyze downloaded `.wim` files and output any sensitive data to the terminal
 
 This tool has two requirements: Impacket and wimtools.
 ```
