@@ -14,7 +14,7 @@ tags:
 ---
 
 ## Introduction
-While MDT has recently been retired, in recent months I have seen deployment shares popping up during engagements. These shares could be for MDT, PDQ, SCCM or WDS, whichever service  those shares contain `.wim` files which are complete captures of a golden image; the exact OS state that gets pushed to every new workstation or server. And because imaging tools need to automate the install, that golden image can ship with credentials baked in: local admin passwords, domain-join accounts, or autologon settings.
+In recent months I have seen deployment shares popping up during engagements. These shares could be for MDT, PDQ, SCCM or WDS, whichever service  those shares contain `.wim` files which are complete captures of a golden image; the exact OS state that gets pushed to every new workstation or server. And because imaging tools need to automate the install, that golden image can ship with credentials baked in: local admin passwords, domain-join accounts, or autologon settings.
 
 
 
