@@ -31,7 +31,7 @@ In some cases, theses shares have been accessible from an unauthenticated perspe
 
 ![](/assets/images/wim2.png)
 
-While MDT was officially retired on January 6, 2026, I am sure we will continue to see these shares on enterprise networks for the near future; at least before those organizations migrate to another solution. It should be noted that `.wim` files are not only found in MDT but other services as well (PDQ, SCCM). For the purposes of this blog post, we will focus on MDT as this pertains to my real-world experiences. 
+It should be noted that `.wim` files are not only found in MDT but other services as well (PDQ, SCCM). For the purposes of this blog post, we will focus on MDT as this pertains to my real-world experiences. 
 
 ---
 ### So you found a WIM file
